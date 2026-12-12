@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T08:58:14.575186Z",
+  "generated_at": "2026-12-12T05:22:33.452718Z",
   "week_label": "Semana 50 de 2026",
-  "period_from": "04/12/2026",
-  "period_to": "11/12/2026",
+  "period_from": "05/12/2026",
+  "period_to": "12/12/2026",
   "total_new_this_week": 9,
   "avg_price_new": 848889,
   "avg_plot_m2_new": 1641,
@@ -45,8 +45,8 @@
         "https://static.fotocasa.es/images/ads/07040c0a-5b50-4300-a86c-d010a72f19ca?rule=original",
         "https://static.fotocasa.es/images/ads/624f89f8-bca7-4c74-a732-46801407af2b?rule=original"
       ],
-      "discovered_at": "2026-12-11T08:58:12.576369Z",
-      "updated_at": "2026-12-11T08:58:12.576379Z",
+      "discovered_at": "2026-12-12T05:22:26.520606Z",
+      "updated_at": "2026-12-12T05:22:26.520615Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 1129,
@@ -178,8 +178,8 @@
         "https://static.fotocasa.es/images/ads/c8320dab-c7d0-4c02-bbca-753f14f2fc79?rule=original",
         "https://static.fotocasa.es/images/ads/e61b0966-0034-4f3d-b040-88baf5297b0f?rule=original"
       ],
-      "discovered_at": "2026-12-11T08:58:12.576599Z",
-      "updated_at": "2026-12-11T08:58:12.576601Z",
+      "discovered_at": "2026-12-12T05:22:26.520829Z",
+      "updated_at": "2026-12-12T05:22:26.520831Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 1520,
@@ -311,8 +311,8 @@
         "https://static.fotocasa.es/images/ads/788236e9-15b6-429f-9311-d25ec2e7fa38?rule=original",
         "https://static.fotocasa.es/images/ads/dbd16827-201f-44cb-819b-0e8b3391f5bf?rule=original"
       ],
-      "discovered_at": "2026-12-11T08:58:12.576823Z",
-      "updated_at": "2026-12-11T08:58:12.576824Z",
+      "discovered_at": "2026-12-12T05:22:26.521026Z",
+      "updated_at": "2026-12-12T05:22:26.521027Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2689,
@@ -444,8 +444,8 @@
         "https://static.fotocasa.es/images/ads/5ef03cbf-0e83-4fab-af70-d8ac585c8e73?rule=original",
         "https://static.fotocasa.es/images/ads/cefef1ab-b724-4a71-81bc-f106483b3cc1?rule=original"
       ],
-      "discovered_at": "2026-12-11T08:58:12.577052Z",
-      "updated_at": "2026-12-11T08:58:12.577053Z",
+      "discovered_at": "2026-12-12T05:22:26.521236Z",
+      "updated_at": "2026-12-12T05:22:26.521238Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2282,
@@ -577,8 +577,8 @@
         "https://static.fotocasa.es/images/ads/c6fb70c1-4c9e-4bc4-bad7-6dbb63b090ff?rule=original",
         "https://static.fotocasa.es/images/ads/e853f0dd-f496-46a2-8883-65ef43245ce2?rule=original"
       ],
-      "discovered_at": "2026-12-11T08:58:12.577242Z",
-      "updated_at": "2026-12-11T08:58:12.577243Z",
+      "discovered_at": "2026-12-12T05:22:26.521407Z",
+      "updated_at": "2026-12-12T05:22:26.521408Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2061,
@@ -683,7 +683,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.340125350101786,-8.334036273109353"
     },
     {
-      "id": "pc-5383223200727577331",
+      "id": "pc-5105982295067493092",
       "title": "Casa en Liáns-Porto de Santa Cruz en Santa Cruz",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/casa-lians_porto_de_santa_cruz15179-70099114790_514469/",
@@ -708,8 +708,8 @@
         "https://fotos.imghs.net/mm-wp/514469/70099114790.514469/514469_70099114790_1b5a2c97-503c-4c17-aa29-e297c1865e82.jpg",
         "https://fotos.imghs.net/prof-wp/logos/Logo_514469_20231110111750.jpg"
       ],
-      "discovered_at": "2026-12-11T08:58:14.574098Z",
-      "updated_at": "2026-12-11T08:58:14.574110Z",
+      "discovered_at": "2026-12-12T05:22:33.451457Z",
+      "updated_at": "2026-12-12T05:22:33.451465Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2212,
@@ -814,7 +814,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.3498,-8.3445"
     },
     {
-      "id": "pc-7913563037765849301",
+      "id": "pc-7756266267985499761",
       "title": "Chalet en Avenida de Ernesto 'Che' Guevara en Perillo",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/chalet-perillo-55003147810_100500/",
@@ -839,8 +839,8 @@
         "https://fotos.imghs.net/mm-wp/1005/394/1005_258508275394_2_2025062018064837017.jpg",
         "https://fotos.imghs.net/prof-wp/logos/logo_168450_120702018112615.jpg"
       ],
-      "discovered_at": "2026-12-11T08:58:14.574571Z",
-      "updated_at": "2026-12-11T08:58:14.574573Z",
+      "discovered_at": "2026-12-12T05:22:33.451982Z",
+      "updated_at": "2026-12-12T05:22:33.451984Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2282,
@@ -945,7 +945,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.3345,-8.3692"
     },
     {
-      "id": "pc-5237081953394379378",
+      "id": "pc-1809973875543970152",
       "title": "Chalet pareado en Perillo en Perillo",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/chalet_pareado-perillo-67557846170_106000/",
@@ -970,8 +970,8 @@
         "https://fotos.imghs.net/mm-wp/1060/3230323630363032/4c997f2d-34e2-4192-b5ef-aa5441bbd587.jpg",
         "https://fotos.imghs.net/prof-wp/logos/logo_996378.jpg"
       ],
-      "discovered_at": "2026-12-11T08:58:14.574693Z",
-      "updated_at": "2026-12-11T08:58:14.574694Z",
+      "discovered_at": "2026-12-12T05:22:33.452131Z",
+      "updated_at": "2026-12-12T05:22:33.452132Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 1520,
@@ -1076,7 +1076,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.3345,-8.3692"
     },
     {
-      "id": "pc-8145683673266463847",
+      "id": "pc-2605795897815685132",
       "title": "Chalet en Avenida de Rosalía de Castro en Santa Cruz",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/chalet-lians_porto_de_santa_cruz15179-66699521511_100500/",
@@ -1101,8 +1101,8 @@
         "https://fotos.imghs.net/mm-wp/1005/3230323630383235/b6aa3af0-ac24-47c7-b0c9-02e593857c12.jpg",
         "https://fotos.imghs.net/prof-wp/logos/Logo_526733_20251218101722.jpg"
       ],
-      "discovered_at": "2026-12-11T08:58:14.574824Z",
-      "updated_at": "2026-12-11T08:58:14.574826Z",
+      "discovered_at": "2026-12-12T05:22:33.452351Z",
+      "updated_at": "2026-12-12T05:22:33.452352Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 1914,
