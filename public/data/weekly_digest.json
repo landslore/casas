@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-27T21:56:48.426516Z",
-  "week_label": "Semana 52 de 2026",
-  "period_from": "20/12/2026",
-  "period_to": "27/12/2026",
-  "total_new_this_week": 7,
-  "avg_price_new": 1081857,
-  "avg_plot_m2_new": 1908,
+  "generated_at": "2026-12-28T05:12:25.581242Z",
+  "week_label": "Semana 53 de 2026",
+  "period_from": "21/12/2026",
+  "period_to": "28/12/2026",
+  "total_new_this_week": 8,
+  "avg_price_new": 1077875,
+  "avg_plot_m2_new": 1766,
   "zones_breakdown": {
     "Montrove": 1,
     "Liáns": 1,
     "Santa Cruz": 1,
-    "Perillo": 4
+    "Perillo": 5
   },
   "portals_breakdown": {
     "Fotocasa": 2,
-    "Pisos.com": 5
+    "Pisos.com": 6
   },
   "properties": [
     {
@@ -45,8 +45,8 @@
         "https://static.fotocasa.es/images/ads/07040c0a-5b50-4300-a86c-d010a72f19ca?rule=original",
         "https://static.fotocasa.es/images/ads/624f89f8-bca7-4c74-a732-46801407af2b?rule=original"
       ],
-      "discovered_at": "2026-12-27T21:56:48.003653Z",
-      "updated_at": "2026-12-27T21:56:48.003662Z",
+      "discovered_at": "2026-12-28T05:12:25.035748Z",
+      "updated_at": "2026-12-28T05:12:25.035759Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 1129,
@@ -178,8 +178,8 @@
         "https://static.fotocasa.es/images/ads/c6fb70c1-4c9e-4bc4-bad7-6dbb63b090ff?rule=original",
         "https://static.fotocasa.es/images/ads/e853f0dd-f496-46a2-8883-65ef43245ce2?rule=original"
       ],
-      "discovered_at": "2026-12-27T21:56:48.004040Z",
-      "updated_at": "2026-12-27T21:56:48.004042Z",
+      "discovered_at": "2026-12-28T05:12:25.036230Z",
+      "updated_at": "2026-12-28T05:12:25.036232Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2061,
@@ -284,7 +284,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.340125350101786,-8.334036273109353"
     },
     {
-      "id": "pc-7369650516332713796",
+      "id": "pc-8528599676788481694",
       "title": "Casa en Liáns-Porto de Santa Cruz en Santa Cruz",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/casa-lians_porto_de_santa_cruz15179-70099114790_514469/",
@@ -309,8 +309,8 @@
         "https://fotos.imghs.net/mm-wp/514469/70099114790.514469/514469_70099114790_1b5a2c97-503c-4c17-aa29-e297c1865e82.jpg",
         "https://fotos.imghs.net/prof-wp/logos/Logo_514469_20231110111750.jpg"
       ],
-      "discovered_at": "2026-12-27T21:56:48.425420Z",
-      "updated_at": "2026-12-27T21:56:48.425429Z",
+      "discovered_at": "2026-12-28T05:12:25.579983Z",
+      "updated_at": "2026-12-28T05:12:25.579995Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2212,
@@ -415,7 +415,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.3498,-8.3445"
     },
     {
-      "id": "pc-2630792865516577167",
+      "id": "pc-6383141277568309516",
       "title": "Casa en Rúa da Mina, 3 en Perillo",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/casa-perillo-68393694600_109200/",
@@ -440,8 +440,8 @@
         "https://fotos.imghs.net/mm-wp/1092/3230323631303134/93e1c896-a080-4e53-9e34-8b7fba2d27fa.jpg",
         "https://fotos.imghs.net/prof-wp/logos/Logo_532726_20260320101150.jpg"
       ],
-      "discovered_at": "2026-12-27T21:56:48.425558Z",
-      "updated_at": "2026-12-27T21:56:48.425559Z",
+      "discovered_at": "2026-12-28T05:12:25.580354Z",
+      "updated_at": "2026-12-28T05:12:25.580355Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2689,
@@ -546,7 +546,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.3345,-8.3692"
     },
     {
-      "id": "pc-3319824965983389310",
+      "id": "pc-2997919896472925989",
       "title": "Casa en Rúa da Mina, 3 en Perillo",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/casa-perillo-68412244537_109200/",
@@ -571,8 +571,8 @@
         "https://fotos.imghs.net/mm-wp/1092/3230323631303134/e4d492f8-efc9-45c9-aafa-fff0561b054b.jpg",
         "https://fotos.imghs.net/prof-wp/logos/Logo_532726_20260320101150.jpg"
       ],
-      "discovered_at": "2026-12-27T21:56:48.425861Z",
-      "updated_at": "2026-12-27T21:56:48.425863Z",
+      "discovered_at": "2026-12-28T05:12:25.580440Z",
+      "updated_at": "2026-12-28T05:12:25.580441Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2837,
@@ -677,7 +677,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.3345,-8.3692"
     },
     {
-      "id": "pc-7069302474212403671",
+      "id": "pc-5098606875417004436",
       "title": "Chalet en Avenida de Ernesto 'Che' Guevara en Perillo",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/chalet-perillo-55003147810_100500/",
@@ -702,8 +702,8 @@
         "https://fotos.imghs.net/mm-wp/1005/394/1005_258508275394_2_2025062018064837017.jpg",
         "https://fotos.imghs.net/prof-wp/logos/logo_168450_120702018112615.jpg"
       ],
-      "discovered_at": "2026-12-27T21:56:48.426084Z",
-      "updated_at": "2026-12-27T21:56:48.426085Z",
+      "discovered_at": "2026-12-28T05:12:25.580709Z",
+      "updated_at": "2026-12-28T05:12:25.580711Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2282,
@@ -808,7 +808,7 @@
       "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.3345,-8.3692"
     },
     {
-      "id": "pc-2455438314155114132",
+      "id": "pc-1192181773660519554",
       "title": "Chalet en Perillo en Perillo",
       "portal": "Pisos.com",
       "portal_url": "https://www.pisos.com/comprar/chalet-perillo15172-70088407512_106400/",
@@ -832,11 +832,141 @@
         "https://fotos.imghs.net/mm-wp/1064/3230323631323233/c114f53e-7851-40bf-a98c-e18ba20f2381.jpg",
         "https://fotos.imghs.net/mm-wp/1064/3230323631323233/3289457f-66cf-4f84-8648-ca929972138c.jpg"
       ],
-      "discovered_at": "2026-12-27T21:56:48.426274Z",
-      "updated_at": "2026-12-27T21:56:48.426275Z",
+      "discovered_at": "2026-12-28T05:12:25.580808Z",
+      "updated_at": "2026-12-28T05:12:25.580809Z",
       "status": "Activo",
       "is_new_this_week": true,
       "price_per_m2": 2163,
+      "nearby_services": [
+        {
+          "poi_id": "gadis_hiper_perillo",
+          "name": "Gadis Híper Perillo",
+          "category": "supermercados",
+          "description": "Gran superficie de alimentación en Perillo",
+          "distance_km": 0.2,
+          "drive_mins": 1,
+          "walk_mins": 3,
+          "gmaps_route_url": "https://www.google.com/maps/dir/?api=1&origin=43.3345,-8.3692&destination=43.3328,-8.3688&travelmode=driving",
+          "lat": 43.3328,
+          "lng": -8.3688
+        },
+        {
+          "poi_id": "playa_santa_cristina",
+          "name": "Playa de Santa Cristina",
+          "category": "playas",
+          "description": "Arenal y deportes náuticos en Perillo",
+          "distance_km": 0.9,
+          "drive_mins": 1,
+          "walk_mins": 12,
+          "gmaps_route_url": "https://www.google.com/maps/dir/?api=1&origin=43.3345,-8.3692&destination=43.3392,-8.3755&travelmode=driving",
+          "lat": 43.3392,
+          "lng": -8.3755
+        },
+        {
+          "poi_id": "puente_pasaje",
+          "name": "Puente del Pasaje (Acceso A Coruña)",
+          "category": "transporte",
+          "description": "Entrada directa a Alfonso Molina y A Coruña (10 min)",
+          "distance_km": 1.2,
+          "drive_mins": 2,
+          "walk_mins": 16,
+          "gmaps_route_url": "https://www.google.com/maps/dir/?api=1&origin=43.3345,-8.3692&destination=43.3342,-8.3808&travelmode=driving",
+          "lat": 43.3342,
+          "lng": -8.3808
+        },
+        {
+          "poi_id": "colegio_miraflores",
+          "name": "Colegio Miraflores (Montrove)",
+          "category": "colegios",
+          "description": "Colegio bilingüe concertado en Montrove",
+          "distance_km": 1.8,
+          "drive_mins": 3,
+          "walk_mins": 24,
+          "gmaps_route_url": "https://www.google.com/maps/dir/?api=1&origin=43.3345,-8.3692&destination=43.3361,-8.3519&travelmode=driving",
+          "lat": 43.3361,
+          "lng": -8.3519
+        },
+        {
+          "poi_id": "playa_bastiagueiro",
+          "name": "Playa de Bastiagueiro",
+          "category": "playas",
+          "description": "Playa de surf y paseo marítimo",
+          "distance_km": 2.7,
+          "drive_mins": 4,
+          "walk_mins": 36,
+          "gmaps_route_url": "https://www.google.com/maps/dir/?api=1&origin=43.3345,-8.3692&destination=43.3486,-8.3512&travelmode=driving",
+          "lat": 43.3486,
+          "lng": -8.3512
+        },
+        {
+          "poi_id": "playa_santa_cruz",
+          "name": "Castillo y Playa de Santa Cruz",
+          "category": "playas",
+          "description": "Castillo histórico de Santa Cruz y puerto",
+          "distance_km": 3.1,
+          "drive_mins": 5,
+          "walk_mins": 41,
+          "gmaps_route_url": "https://www.google.com/maps/dir/?api=1&origin=43.3345,-8.3692&destination=43.3511,-8.349&travelmode=driving",
+          "lat": 43.3511,
+          "lng": -8.349
+        },
+        {
+          "poi_id": "mercadona_santacruz",
+          "name": "Mercadona Santa Cruz",
+          "category": "supermercados",
+          "description": "Supermercado principal de Santa Cruz",
+          "distance_km": 3.1,
+          "drive_mins": 5,
+          "walk_mins": 41,
+          "gmaps_route_url": "https://www.google.com/maps/dir/?api=1&origin=43.3345,-8.3692&destination=43.3445,-8.3421&travelmode=driving",
+          "lat": 43.3445,
+          "lng": -8.3421
+        },
+        {
+          "poi_id": "ceip_isidro_parga",
+          "name": "CEIP Isidro Parga Pondal (Santa Cruz)",
+          "category": "colegios",
+          "description": "Colegio público en Santa Cruz",
+          "distance_km": 3.4,
+          "drive_mins": 5,
+          "walk_mins": 45,
+          "gmaps_route_url": "https://www.google.com/maps/dir/?api=1&origin=43.3345,-8.3692&destination=43.349,-8.342&travelmode=driving",
+          "lat": 43.349,
+          "lng": -8.342
+        }
+      ],
+      "gmaps_location_url": "https://www.google.com/maps/search/?api=1&query=43.3345,-8.3692"
+    },
+    {
+      "id": "pc-7746895901199440086",
+      "title": "Chalet en Perillo en Perillo",
+      "portal": "Pisos.com",
+      "portal_url": "https://www.pisos.com/comprar/chalet-perillo15172-70014998732_106400/",
+      "zone": "Perillo",
+      "full_address": "Chalet en Perillo, Perillo, Oleiros (A Coruña)",
+      "lat": 43.3345,
+      "lng": -8.3692,
+      "property_type": "Chalet unifamiliar",
+      "setting": "Zona residencial unifamiliar",
+      "price": 1050000,
+      "currency": "€",
+      "built_m2": 523,
+      "plot_m2": 773,
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "has_porch": true,
+      "porch_description": "Porche cubierto exterior con vistas a la parcela privada.",
+      "garage_spots": 2,
+      "description": "Un oasis privado en oleiros: 1.800 m² de jardín y piscina climatizada\nEn una de las zonas residenciales más apreciadas de oleiros,...",
+      "photos": [
+        "https://fotos.imghs.net/mm-wp/1064/3230323631323232/7b4a1077-5db5-4125-8408-4061b6405df7.jpg",
+        "https://fotos.imghs.net/mm-wp/1064/3230323631323232/d363ad8e-1d74-4342-9e49-fa8914f5204d.jpg"
+      ],
+      "discovered_at": "2026-12-28T05:12:25.580896Z",
+      "updated_at": "2026-12-28T05:12:25.580897Z",
+      "status": "Activo",
+      "is_new_this_week": true,
+      "price_per_m2": 2008,
       "nearby_services": [
         {
           "poi_id": "gadis_hiper_perillo",
@@ -940,11 +1070,11 @@
   ],
   "historical_weeks": [
     {
-      "week_number": 52,
+      "week_number": 53,
       "year": 2026,
-      "label": "Semana 52 (Actual)",
-      "count": 7,
-      "avg_price": 1081857
+      "label": "Semana 53 (Actual)",
+      "count": 8,
+      "avg_price": 1077875
     }
   ]
 }
